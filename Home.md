@@ -11,6 +11,7 @@
    
 Navigate to your project root   
 `curl -sS https://getcomposer.org/installer | php`  
+`composer update`
 
 ### Install Oil
 `$ curl get.fuelphp.com/oil | sh  `
