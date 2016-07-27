@@ -4,4 +4,8 @@
 #### Linux
 `sudo apt-get install php5 git php5-curl`
 
+
 #### OSX
+`ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" < /dev/null 2> /dev/null`
+'brew install curl'
+`curl -sS https://getcomposer.org/installer | php`
