@@ -10,4 +10,7 @@
 `brew install curl` 
    
 Navigate to your project directory   
-`curl -sS https://getcomposer.org/installer | php`    
+`curl -sS https://getcomposer.org/installer | php`  
+
+### Install Oil
+`$ curl get.fuelphp.com/oil | sh  `
