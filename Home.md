@@ -7,5 +7,6 @@
 
 #### OSX
 `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" < /dev/null 2> /dev/null`    
-'brew install curl'    
+`brew install curl`    
+Navigate to your project directory
 `curl -sS https://getcomposer.org/installer | php`    
