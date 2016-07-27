@@ -9,8 +9,11 @@
 `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" < /dev/null 2> /dev/null`    
 `brew install curl` 
    
-Navigate to your project directory   
+Navigate to your project root   
 `curl -sS https://getcomposer.org/installer | php`  
 
 ### Install Oil
 `$ curl get.fuelphp.com/oil | sh  `
+
+### Initialize
+`oil create codestr`
