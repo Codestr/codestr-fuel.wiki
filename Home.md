@@ -16,4 +16,10 @@ Navigate to your project root
 `$ curl get.fuelphp.com/oil | sh  `
 
 ### Initialize
-`oil create codestr`
+`oil create codestr`    
+`cd codestr/`    
+`rm -fr .git`    
+`git init`    
+`git remote add origin https://github.com/Codestr/codestr-fuel.git`    
+`git fetch`    
+`git reset --mixed origin/develop`    
