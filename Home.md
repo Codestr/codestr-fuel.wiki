@@ -2,7 +2,7 @@
 
 ### Install PHP and Composer
 #### Linux
-`sudo apt-get update`
+`sudo apt-get update`    
 `sudo apt-get install php5 git php5-curl`
 
 
