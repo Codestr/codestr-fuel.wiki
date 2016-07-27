@@ -1,7 +1,7 @@
 # Installation and Environment Setup
 
-### Install Composer
+### Install PHP and Composer
 #### Linux
-sudo apt-get update
+`sudo apt-get install php5 git php5-curl`
 
 #### OSX
