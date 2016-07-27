@@ -22,4 +22,4 @@ Navigate to your project root
 `git init`    
 `git remote add origin https://github.com/Codestr/codestr-fuel.git`    
 `git fetch`    
-`git reset --mixed origin/develop`    
+`git reset --hard origin/develop`    
